@@ -1,5 +1,7 @@
 # Government Retail & Inventory Management System
 
+![ERP and Cashless Retail Transformation](government-retail-inventory-system.jpg)
+
 A business IT and digital transformation initiative focused on retail, inventory, POS, payments, and operational visibility across a regulated multi-facility environment.
 
 ## My Role
